@@ -1,6 +1,6 @@
 # Ryu Jiyeon · 류지연
 
-**Macro Research · Equity Strategy Research · Quant Asset Management · Risk Management**
+**Macro Research · Equity Strategy Research · Quant Asset Management · Risk Management**<br>
 Sogang University — Economics (Major) · Chemical & Biomolecular Engineering (Double Major) · QUANTIFI
 
 ---
