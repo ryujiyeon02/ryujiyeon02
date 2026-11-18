@@ -5,7 +5,7 @@ Sogang University — Economics (Major) · Chemical & Biomolecular Engineering (
 
 ---
 
-## 📰 QUANTIFI 7AM Report
+## 📰 MIFFY 7AM Report
 
 <table>
 <tr>
