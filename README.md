@@ -33,7 +33,7 @@ Daily US and Korean market briefings, source-linked claim extraction, and an int
 
 미국·한국 시장 브리핑을 자동 발행하고, 뉴스·공시에 담긴 인과 주장을 원문 근거와 함께 추출합니다.
 
-<a href="https://ryujiyeon02.github.io/research-automation-MVP/research-map/"><img src="https://raw.githubusercontent.com/ryujiyeon02/research-automation-MVP/main/docs/research-map/preview.png" width="700" alt="Latest five-session Graphify map · 최근 5거래일 경제지도"></a>
+<a href="https://ryujiyeon02.github.io/research-automation-MVP/research-map/"><img src="https://raw.githubusercontent.com/ryujiyeon02/research-automation-MVP/main/docs/research-map/preview.png" width="640" alt="Latest five-session Graphify map · 최근 5거래일 경제지도"></a>
 
 **[Project · 프로젝트 보기](https://github.com/ryujiyeon02/research-automation-MVP)** · **[Interactive map · 경제지도 열기](https://ryujiyeon02.github.io/research-automation-MVP/research-map/)** · **[Dashboard · 종목 및 출처 보기](https://ryujiyeon02.github.io/research-automation-MVP/research-map/?view=details)**
 
