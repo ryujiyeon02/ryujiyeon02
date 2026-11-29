@@ -49,7 +49,7 @@ I am interested in quantitative analysis, macro analysis and mathematical modeli
 |---|---|
 | [7AM-report](https://github.com/ryujiyeon02/7AM-report) | Daily market brief: U.S. equities, macro, Korean equities, FICC |
 | [Dubai-oil-industry-QARDL](https://github.com/ryujiyeon02/Dubai-oil-industry-QARDL) | Dubai crude vs. KOSPI200 and 27 industries across return quantiles (QARDL) |
-| [research-automation-MVP](https://github.com/ryujiyeon02/research-automation-MVP) | 🧪 *Experimental* — LLM-based extraction of causal claims from filings and macro documents |
+| [research-automation-MVP](https://github.com/ryujiyeon02/research-automation-MVP) | Daily market briefings, source-linked claim extraction, and a [5-Session Economic Map](https://ryujiyeon02.github.io/research-automation-MVP/research-map/) · 일일 브리핑, 근거 기반 인과 주장 추출, 5거래일 경제지도 |
 
 ### Equity Strategy Research · 주식전략 리서치
 
