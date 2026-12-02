@@ -37,10 +37,12 @@ Daily US and Korean market briefings, source-linked claim extraction, and an int
 <tr>
 <th>경제지도 · Graphify</th>
 <th>종목 대시보드 · Dashboard</th>
+<th>주간 캘린더 · Calendar</th>
 </tr>
 <tr>
 <td valign="top"><a href="https://ryujiyeon02.github.io/research-automation-MVP/research-map/"><img src="https://raw.githubusercontent.com/ryujiyeon02/research-automation-MVP/main/docs/research-map/preview.png" width="232" alt="최근 5거래일 Graphify 경제지도"></a></td>
 <td valign="top"><a href="https://ryujiyeon02.github.io/research-automation-MVP/research-map/?view=details"><img src="https://raw.githubusercontent.com/ryujiyeon02/research-automation-MVP/main/docs/research-map/dashboard-preview.png" width="232" alt="최근 5거래일 종목·기사·공시 대시보드"></a></td>
+<td valign="top"><a href="https://ryujiyeon02.github.io/research-automation-MVP/research-calendar/"><img src="https://raw.githubusercontent.com/ryujiyeon02/research-automation-MVP/main/docs/research-calendar/preview.png" width="232" alt="주간 경제지표와 기업 실적 일정"></a></td>
 </tr>
 </table>
 
